@@ -1,6 +1,6 @@
 cask "upheap" do
-  version "0.14.0"
-  sha256 "a2cd3d429b07e4e155cdd4807959d3a88a384b60165d20f7caa216abfff6d665"
+  version "0.15.0"
+  sha256 "aa176a816da54d9bce4cd03bf513b45c02cdc1e630d2b5098808a3d6fa44533b"
 
   url "https://github.com/bzzzzzz/upheap/releases/download/v#{version}/upheap-aarch64-apple-darwin.tar.gz"
   name "upheap"
