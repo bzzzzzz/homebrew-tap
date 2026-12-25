@@ -1,6 +1,6 @@
 cask "grove" do
-  version "0.2.0"
-  sha256 "e7d33b638f4f4162bee38de78e90b06d0381cbe71e896cc0849b962851df7c42"
+  version "0.3.0"
+  sha256 "efc8113de425d510839d0a2b0b8091f81446343da9a6eb6044788de5278b0abc"
 
   url "https://github.com/bzzzzzz/grove/releases/download/v#{version}/Grove.app-aarch64-apple-darwin.zip"
   name "Grove"
